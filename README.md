@@ -1,276 +1,56 @@
-# 🧑‍💻 Reactive Forms - User Management
+# Reactive Forms, User Management
 
-Aplicação desenvolvida em **Angular** para gerenciamento de usuários utilizando **Reactive Forms**, com arquitetura modular baseada em **components, services e tipagem forte em TypeScript**.
+English | [Português](README.pt-BR.md)
 
-O projeto demonstra boas práticas modernas de desenvolvimento front-end como:
+![Angular](https://img.shields.io/badge/Angular-21-DD0031?logo=angular&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Angular Material](https://img.shields.io/badge/Angular%20Material-21-00897B?logo=angular&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-3-06B6D4?logo=tailwindcss&logoColor=white)
 
-* separação de responsabilidades
-* organização escalável de componentes
-* uso de services para lógica de negócio
-* formulários reativos
-* uso de Angular Material para UI
+Angular application for user management built with Reactive Forms, modular components, services and strong TypeScript typing. It covers user listing, detailed view and editing of personal data, phones, addresses and dependents, with form validation throughout.
 
----
+## Features
 
-# 📸 Funcionalidades
+- User listing and detailed information view
+- Editing of general information, contact phones and addresses
+- Dependents management
+- Reactive Forms validation
+- Confirmation dialogs and reusable button containers
+- Interfaces for cities, states and countries responses
 
-✔️ Listagem de usuários
+## Tech stack
 
-✔️ Visualização de informações detalhadas 
+| Technology | What it does here |
+|---|---|
+| Angular 21 | The application, modular architecture |
+| Reactive Forms | Form state and validation |
+| Angular Material 21 | UI components |
+| Tailwind CSS 3 | Utility styling |
+| TypeScript | Strong typing with interfaces and enums |
 
-✔️ Edição de dados pessoais 
-
-✔️ Gerenciamento de telefones 
-
-✔️ Gerenciamento de endereços 
-
-✔️ Gerenciamento de dependentes 
-
-✔️ Validação de formulários com Reactive Forms 
-
-✔️ Máscaras para CPF e telefone 
-
----
-
-# 🚀 Tecnologias utilizadas
-
-* Angular
-* TypeScript
-* RxJS
-* Angular Material
-* TailwindCSS
-* ngx-mask
-* PNPM
-* Vitest
-
----
-
-# 🏗️ Arquitetura do projeto
-
-O projeto segue uma estrutura modular baseada em **separação por responsabilidade**.
+## Project structure
 
 ```
-src/app
-│
-├── components
-├── services
-├── interfaces
-├── enums
-├── pipes
-├── types
-└── angular-material
+src/app/
+  components/   Users list, information views and edit screens
+  services/     Business logic and data access
+  interfaces/   User, form and location response types
+  enums/        Shared enumerations
+  pipes/        Display formatting
 ```
 
-Cada camada possui uma responsabilidade clara.
-
----
-
-# 🧩 Estrutura de Components
-
-A pasta `components` contém toda a estrutura visual da aplicação.
-
-```
-components
-│
-├── users-list
-│
-├── user-informations-container
-│
-├── user-info-item
-│
-├── general-informations
-├── general-informations-edit
-│
-├── contact-informations
-├── contact-informations-edit
-│   ├── address-group-edit
-│   └── contact-phone-edit
-│
-├── user-dependents-list
-├── user-dependents-list-edit
-│
-├── buttons-conteiners
-│
-└── confirmation-dialog
-```
-
-### Principais responsabilidades
-
-**users-list**
-
-* Exibe a lista de usuários cadastrados.
-
-**user-informations-container**
-
-* Container principal responsável por organizar as informações do usuário.
-
-**user-info-item**
-
-* Componente reutilizável para exibição de informações individuais.
-
-**general-informations**
-
-* Exibição das informações pessoais do usuário.
-
-**general-informations-edit**
-
-* Formulário para edição dessas informações.
-
-**contact-informations**
-
-* Exibição de telefones e endereços.
-
-**contact-informations-edit**
-
-* Edição de telefones e endereços.
-* Contém subcomponentes:
-
-  * `address-group-edit`
-  * `contact-phone-edit`
-
-**user-dependents-list**
-
-* Lista de dependentes do usuário.
-
-**user-dependents-list-edit**
-
-* Permite edição e manipulação dos dependentes.
-
-**confirmation-dialog**
-
-* Dialog reutilizável para confirmação de ações.
-
-**buttons-conteiners**
-
-* Componente responsável por agrupar botões de ação (salvar, cancelar etc).
-
----
-
-# ⚙️ Services
-
-A pasta `services` contém a lógica de negócio da aplicação.
-
-Principais serviços:
-
-**users.service**
-
-* Gerenciamento da lista de usuários.
-
-**update-user.service**
-
-* Atualização de informações de usuário.
-
-**user-form-raw-value.service**
-
-* Conversão de dados do formulário.
-
-**countries / states / cities services**
-
-* Fornecimento de dados de localização.
-
----
-
-# 🧠 Conceitos aplicados
-
-O projeto utiliza vários conceitos importantes do Angular:
-
-### Reactive Forms
-
-Uso de formulários reativos para controle de estado e validação.
-
-### Arquitetura baseada em Services
-
-A lógica de negócio fica isolada da camada de apresentação.
-
-### Pipes customizados
-
-* formatação de CPF
-* formatação de telefone
-* transformação de estado civil
-
-### Tipagem forte
-
-Uso de:
-
-* interfaces
-* enums
-* types
-
-para evitar inconsistências de dados.
-
----
-
-# 📦 Instalação
-
-Clone o repositório:
-
-```bash
-git clone https://github.com/seu-usuario/seu-repositorio.git
-```
-
-Entre na pasta:
-
-```bash
-cd reactive-forms-project
-```
-
-Instale as dependências:
+## How to run
 
 ```bash
 pnpm install
-```
-
-ou
-
-```bash
-npm install
-```
-
----
-
-# ▶️ Rodando a aplicação
-
-```bash
 pnpm start
 ```
 
-ou
+Then open `http://localhost:4200`.
 
-```bash
-ng serve
-```
+## Author
 
-Aplicação disponível em:
+**Higor Amaral Hungria**, backend developer focused on Java and Spring Boot, also working with TypeScript, Node.js and Angular.
 
-```
-http://localhost:4200
-```
-
----
-
-# 🧪 Testes
-
-O projeto utiliza **Vitest** para testes.
-
-Executar testes:
-
-```bash
-pnpm test
-```
-
----
-
-# 📚 Aprendizados demonstrados neste projeto
-
-* Arquitetura Angular escalável
-* Componentização avançada
-* Gerenciamento de formulários complexos
-* Boas práticas com TypeScript
-* Separação de responsabilidades
-* Reutilização de componentes
-
----
-
-# 👨‍💻 Autor
-
-Desenvolvido como projeto de estudo focado em **Angular + Reactive Forms + arquitetura de aplicações front-end escaláveis**.
+- GitHub: [github.com/Higur1](https://github.com/Higur1)
+- LinkedIn: [linkedin.com/in/higorhungria](https://www.linkedin.com/in/higorhungria)
